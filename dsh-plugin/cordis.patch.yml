@@ -1,0 +1,3 @@
+- insert:
+    - id: zotero-quote
+      name: '@local/dsh-zotero-quote'

@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero DSH Quote",
+  "version": "2.0.1",
+  "description": "在 Zotero 中拖选论文原文，复制为带论文路径的 DSH 引用；手动切到 DSH 输入框按 ⌘V 即可讨论。",
+  "author": "zzrtbf",
+  "icons": {
+    "48": "content/icons/icon-48.png",
+    "96": "content/icons/icon-96.png"
+  },
+  "applications": {
+    "zotero": {
+      "id": "zotero-dsh-chat@local",
+      "strict_min_version": "7.0",
+      "strict_max_version": "10.9.9",
+      "update_url": "https://example.invalid/zotero-dsh-chat/updates.json"
+    }
+  }
+}
